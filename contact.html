@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page fit on phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student travel guide to Beijing, Shanghai, Chengdu, and Xi'an.">
+  <title>Contact | Travel Guide</title>
+  <!-- Link to our CSS file (all the design is there) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== Header: site name, menu links and buttons (same on every page) ===== -->
+  <header>
+    <div class="header-content">
+      <a class="site-name" href="index.html">&#x2708;&#xFE0F; Travel Guide</a>
+
+      <!-- Navigation menu (id="menu" is used by JavaScript on phones) -->
+      <nav id="menu" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="tips.html">Travel Tips</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="active" aria-current="page">Contact</a>
+      </nav>
+
+      <!-- Menu button (only shows on phones). onclick runs toggleMenu() in script.js -->
+      <button id="menu-button" onclick="toggleMenu()" aria-label="Open menu">&#9776; Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <h1>About Us &amp; Contact</h1>
+    <p>Learn about our project and try the sample contact form.</p>
+
+    <!-- ===== About the project ===== -->
+    <section>
+      <h2>About Our Project</h2>
+      <p>We are a student team creating a travel website for our final exam project. We chose four cities with different sights and culture: Beijing, Shanghai, Chengdu, and Xi'an.</p>
+      <p>Our goal is to give visitors a short introduction to each city through photos and simple descriptions.</p>
+      <h3>What You Can Find Here</h3>
+      <ul>
+        <li>City introductions and landmarks</li>
+        <li>Travel photos and local food</li>
+        <li>Basic tips and a packing checklist for your trip</li>
+      </ul>
+    </section>
+
+    <!-- ===== Contact form. The button runs sendMessage() in script.js ===== -->
+    <section class="box">
+      <h2>Contact Form</h2>
+      <p id="form-note">This is a classroom demo form. It does not send or save messages.</p>
+
+      <form aria-describedby="form-note">
+        <label for="name">Your Name</label>
+        <input id="name" type="text" name="name" placeholder="Enter your name">
+
+        <label for="email">Your Email</label>
+        <input id="email" type="email" name="email" placeholder="Enter your email">
+
+        <label for="city">City You Are Interested In</label>
+        <select id="city" name="city">
+          <option value="">Choose a city</option>
+          <option value="beijing">Beijing</option>
+          <option value="shanghai">Shanghai</option>
+          <option value="chengdu">Chengdu</option>
+          <option value="xian">Xi'an</option>
+        </select>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message"></textarea>
+
+        <!-- type="button" so the page does not reload. onclick runs sendMessage() in script.js -->
+        <button type="button" onclick="sendMessage()">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer>
+    <p>Travel Guide | Final Exam Project</p>
+    <p>Beijing · Shanghai · Chengdu · Xi'an</p>
+  </footer>
+
+
+  <!-- Our JavaScript file. It is loaded at the end so the page is ready first -->
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page fit on phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student travel guide to Beijing, Shanghai, Chengdu, and Xi'an.">
+  <title>Travel Tips | Travel Guide</title>
+  <!-- Link to our CSS file (all the design is there) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== Header: site name, menu links and buttons (same on every page) ===== -->
+  <header>
+    <div class="header-content">
+      <a class="site-name" href="index.html">&#x2708;&#xFE0F; Travel Guide</a>
+
+      <!-- Navigation menu (id="menu" is used by JavaScript on phones) -->
+      <nav id="menu" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="tips.html" class="active" aria-current="page">Travel Tips</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- Menu button (only shows on phones). onclick runs toggleMenu() in script.js -->
+      <button id="menu-button" onclick="toggleMenu()" aria-label="Open menu">&#9776; Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <h1>Travel Tips</h1>
+    <p>A few simple ideas to help you prepare for your trip.</p>
+
+    <!-- ===== Tip 1 ===== -->
+    <section>
+      <h2>1. Make a Simple Plan</h2>
+      <p>Choose the places you want to see and group nearby sights together. Leave some free time instead of filling every hour.</p>
+      <ul>
+        <li>Check the opening times of attractions before you go.</li>
+        <li>Find out whether a ticket or reservation is needed.</li>
+        <li>Save your hotel address and important travel details.</li>
+      </ul>
+    </section>
+
+    <!-- ===== Tip 2: packing list ===== -->
+    <section class="box">
+      <h2>2. Pack the Essentials &#x1F9F3;</h2>
+      <p>Bring these things with you:</p>
+      <ul>
+        <li>ID or passport and travel documents</li>
+        <li>Phone, charger, and a power bank</li>
+        <li>Comfortable walking shoes</li>
+        <li>A water bottle and an umbrella</li>
+        <li>Clothes suitable for the weather</li>
+      </ul>
+    </section>
+
+    <!-- ===== Tip 3 ===== -->
+    <section>
+      <h2>3. Think About Transport</h2>
+      <p>Check a map before leaving your accommodation. Public transport can be useful for city trips. Keep enough time for the journey between sights.</p>
+    </section>
+
+    <!-- ===== Tip 4 ===== -->
+    <section>
+      <h2>4. Enjoy Local Food and Culture</h2>
+      <p>Try food that interests you and ask about ingredients if you need to. For hotpot, choose a spice level you feel comfortable with.</p>
+      <p>Follow the rules at museums and historic places. Keep public spaces clean and be considerate when taking photos.</p>
+    </section>
+
+    <!-- ===== Travel fun fact. onclick runs showFact() in script.js ===== -->
+    <section class="box yellow">
+      <h2>Travel Fun Fact &#x1F4A1;</h2>
+      <p>Click the button to learn something fun about our cities.</p>
+      <button class="pink" onclick="showFact()">Show Me a Fun Fact</button>
+      <!-- JavaScript writes the fact inside this empty paragraph -->
+      <p id="fact-result" class="result"></p>
+    </section>
+
+    <p><a class="button" href="destinations.html">Choose a Destination</a></p>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer>
+    <p>Travel Guide | Final Exam Project</p>
+    <p>Beijing · Shanghai · Chengdu · Xi'an</p>
+  </footer>
+
+
+  <!-- Our JavaScript file. It is loaded at the end so the page is ready first -->
+  <script src="js/script.js"></script>
+</body>
+</html>

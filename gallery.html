@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student travel guide to Beijing, Shanghai, Chengdu, and Xi'an.">
+  <title>Gallery | Travel Guide</title>
+  <!-- Link to our CSS file (all the design is there) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== Header: site name, menu links and buttons (same on every page) ===== -->
+  <header>
+    <div class="header-content">
+      <a class="site-name" href="index.html">&#x2708;&#xFE0F; Travel Guide</a>
+
+      <!-- Navigation menu (id="menu" is used by JavaScript on phones) -->
+      <nav id="menu" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="tips.html">Travel Tips</a>
+        <a href="gallery.html" class="active" aria-current="page">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- Menu button (only shows on phones). onclick runs toggleMenu() in script.js -->
+      <button id="menu-button" onclick="toggleMenu()" aria-label="Open menu">&#9776; Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <h1>Photo Gallery</h1>
+    <p>A closer look at the sights and details of each city.</p>
+    <!-- Quick links that jump to each city section -->
+    <div class="city-links"><a href="#beijing">Beijing</a> <a href="#shanghai">Shanghai</a> <a href="#chengdu">Chengdu</a> <a href="#xian">Xi&#x27;an</a></div>
+    <!-- ===== Beijing section ===== -->
+    <section id="beijing">
+      <h2>&#x1F3EF; Beijing</h2>
+      <div class="cards">
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/beijing/01-tiananmen.jpg" alt="Tiananmen" loading="lazy">
+          </div>
+          <figcaption>Tiananmen</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/beijing/02-guomao.jpg" alt="Guomao" loading="lazy">
+          </div>
+          <figcaption>Guomao</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/beijing/03-cbd.jpg" alt="Beijing CBD" loading="lazy">
+          </div>
+          <figcaption>Beijing CBD</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/beijing/04-forbidden-city.jpg" alt="The Forbidden City" loading="lazy">
+          </div>
+          <figcaption>The Forbidden City</figcaption>
+        </figure>
+      </div>
+      <p><a href="destinations.html#beijing">Read about Beijing &rarr;</a></p>
+    </section>
+    <!-- ===== Shanghai section ===== -->
+    <section id="shanghai">
+      <h2>&#x1F303; Shanghai</h2>
+      <div class="cards">
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/shanghai/01-lujiazui-night.jpg" alt="Lujiazui at Night" loading="lazy">
+          </div>
+          <figcaption>Lujiazui at Night</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/shanghai/02-oriental-pearl-river.jpg" alt="The Oriental Pearl Tower and the Huangpu River" loading="lazy">
+          </div>
+          <figcaption>The Oriental Pearl Tower and the Huangpu River</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/shanghai/03-lujiazui-sunset.jpg" alt="The Lujiazui Skyline at Sunset" loading="lazy">
+          </div>
+          <figcaption>The Lujiazui Skyline at Sunset</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/shanghai/04-disney-castle.jpg" alt="Shanghai Disneyland" loading="lazy">
+          </div>
+          <figcaption>Shanghai Disneyland</figcaption>
+        </figure>
+      </div>
+      <p><a href="destinations.html#shanghai">Read about Shanghai &rarr;</a></p>
+    </section>
+    <!-- ===== Chengdu section ===== -->
+    <section id="chengdu">
+      <h2>&#x1F43C; Chengdu</h2>
+      <div class="cards">
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/chengdu/01-city-view.jpg" alt="Chengdu City View" loading="lazy">
+          </div>
+          <figcaption>Chengdu City View</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/chengdu/02-panda-culture.jpg" alt="Panda Culture" loading="lazy">
+          </div>
+          <figcaption>Panda Culture</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/chengdu/03-dujiangyan-night.jpg" alt="Dujiangyan at Night" loading="lazy">
+          </div>
+          <figcaption>Dujiangyan at Night</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/chengdu/04-sichuan-hotpot.jpg" alt="Sichuan Hotpot" loading="lazy">
+          </div>
+          <figcaption>Sichuan Hotpot</figcaption>
+        </figure>
+      </div>
+      <p><a href="destinations.html#chengdu">Read about Chengdu &rarr;</a></p>
+    </section>
+    <!-- ===== Xian section ===== -->
+    <section id="xian">
+      <h2>&#x1F5FF; Xi&#x27;an</h2>
+      <div class="cards">
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/xian/01-city-wall-and-skyline.jpg" alt="Xi&#x27;an: Old and New" loading="lazy">
+          </div>
+          <figcaption>Xi&#x27;an: Old and New</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/xian/02-grand-tang-night.jpg" alt="Grand Tang Mall at Night" loading="lazy">
+          </div>
+          <figcaption>Grand Tang Mall at Night</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/xian/03-terracotta-warriors.jpg" alt="The Terracotta Warriors" loading="lazy">
+          </div>
+          <figcaption>The Terracotta Warriors</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="photo">
+            <img src="images/xian/04-traditional-architecture.jpg" alt="Traditional Architecture" loading="lazy">
+          </div>
+          <figcaption>Traditional Architecture</figcaption>
+        </figure>
+      </div>
+      <p><a href="destinations.html#xian">Read about Xi&#x27;an &rarr;</a></p>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer>
+    <p>Travel Guide | Final Exam Project</p>
+    <p>Beijing · Shanghai · Chengdu · Xi'an</p>
+  </footer>
+
+
+  <!-- Our JavaScript file. It is loaded at the end so the page is ready first -->
+  <script src="js/script.js"></script>
+</body>
+</html>

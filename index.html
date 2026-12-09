@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page fit on phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student travel guide to Beijing, Shanghai, Chengdu, and Xi'an.">
+  <title>Home | Travel Guide</title>
+  <!-- Link to our CSS file (all the design is there) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== Header: site name, menu links and buttons (same on every page) ===== -->
+  <header>
+    <div class="header-content">
+      <a class="site-name" href="index.html">&#x2708;&#xFE0F; Travel Guide</a>
+
+      <!-- Navigation menu (id="menu" is used by JavaScript on phones) -->
+      <nav id="menu" aria-label="Main navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="tips.html">Travel Tips</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- Menu button (only shows on phones). onclick runs toggleMenu() in script.js -->
+      <button id="menu-button" onclick="toggleMenu()" aria-label="Open menu">&#9776; Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero: text on the left, photo on the right ===== -->
+    <section class="hero">
+      <div>
+        <h1>Explore Four Cities in China</h1>
+        <p>Old palaces, shiny skylines, cute pandas and spicy hotpot. Find the city you would like to visit!</p>
+        <a class="button" href="destinations.html">View Destinations</a>
+      </div>
+      <img src="images/shanghai/01-lujiazui-night.jpg" alt="Shanghai city view at night">
+    </section>
+
+    <!-- ===== Welcome text and city cards ===== -->
+    <section>
+      <h2>Welcome to Our Travel Guide</h2>
+      <p>Our website introduces Beijing, Shanghai, Chengdu, and Xi'an. Take a look at their landmarks, city views, and local culture through our photo collection.</p>
+
+      <h2>Choose Your Destination</h2>
+      <!-- .cards uses CSS Grid to place the cards in a row -->
+      <div class="cards">
+        <article class="city-card">
+          <img src="images/beijing/01-tiananmen.jpg" alt="Tiananmen">
+          <div class="card-text">
+            <h3>&#x1F3EF; Beijing</h3>
+            <p>Historic sights and a modern skyline.</p>
+            <a href="destinations.html#beijing">Explore Beijing &rarr;</a>
+          </div>
+        </article>
+        <article class="city-card">
+          <img src="images/shanghai/01-lujiazui-night.jpg" alt="Lujiazui at Night">
+          <div class="card-text">
+            <h3>&#x1F303; Shanghai</h3>
+            <p>River views, skyscrapers, and Disneyland.</p>
+            <a href="destinations.html#shanghai">Explore Shanghai &rarr;</a>
+          </div>
+        </article>
+        <article class="city-card">
+          <img src="images/chengdu/01-city-view.jpg" alt="Chengdu City View">
+          <div class="card-text">
+            <h3>&#x1F43C; Chengdu</h3>
+            <p>Panda culture, city views, and hotpot.</p>
+            <a href="destinations.html#chengdu">Explore Chengdu &rarr;</a>
+          </div>
+        </article>
+        <article class="city-card">
+          <img src="images/xian/01-city-wall-and-skyline.jpg" alt="Xi'an: Old and New">
+          <div class="card-text">
+            <h3>&#x1F5FF; Xi'an</h3>
+            <p>City walls, night scenes, and history.</p>
+            <a href="destinations.html#xian">Explore Xi'an &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- ===== Link to the tips page ===== -->
+    <section>
+      <h2>Before You Travel</h2>
+      <p>Make a simple plan, pack what you need, and leave time to explore.</p>
+      <a class="button" href="tips.html">Read our travel tips &rarr;</a>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer>
+    <p>Travel Guide | Final Exam Project</p>
+    <p>Beijing · Shanghai · Chengdu · Xi'an</p>
+  </footer>
+
+
+  <!-- Our JavaScript file. It is loaded at the end so the page is ready first -->
+  <script src="js/script.js"></script>
+</body>
+</html>

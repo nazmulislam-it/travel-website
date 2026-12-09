@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student travel guide to Beijing, Shanghai, Chengdu, and Xi'an.">
+  <title>Destinations | Travel Guide</title>
+  <!-- Link to our CSS file (all the design is there) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== Header: site name, menu links and buttons (same on every page) ===== -->
+  <header>
+    <div class="header-content">
+      <a class="site-name" href="index.html">&#x2708;&#xFE0F; Travel Guide</a>
+
+      <!-- Navigation menu (id="menu" is used by JavaScript on phones) -->
+      <nav id="menu" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="destinations.html" class="active" aria-current="page">Destinations</a>
+        <a href="tips.html">Travel Tips</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- Menu button (only shows on phones). onclick runs toggleMenu() in script.js -->
+      <button id="menu-button" onclick="toggleMenu()" aria-label="Open menu">&#9776; Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="top"></div>
+    <h1>Destinations</h1>
+    <p>Get to know four cities through their sights, buildings, and food.</p>
+
+    <!-- ===== Random city picker. onclick runs pickRandomCity() in script.js ===== -->
+    <section class="box">
+      <h2>Can't Decide? &#x1F3B2;</h2>
+      <p>Click the button and we will pick a city for you!</p>
+      <button onclick="pickRandomCity()">Pick a City for Me</button>
+      <!-- JavaScript writes the city inside this empty paragraph -->
+      <p id="random-result" class="result"></p>
+    </section>
+
+    <!-- Quick links that jump to each city section -->
+    <div class="city-links"><a href="#beijing">Beijing</a> <a href="#shanghai">Shanghai</a> <a href="#chengdu">Chengdu</a> <a href="#xian">Xi&#x27;an</a></div>
+    <!-- ===== Beijing section ===== -->
+    <section id="beijing">
+      <h2>&#x1F3EF; Beijing</h2>
+      <p>Beijing has both historic sights and a modern skyline. Visit Tiananmen and the Forbidden City, then see the tall buildings around Guomao and the CBD.</p>
+      <div class="cards">
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/beijing/01-tiananmen.jpg" alt="Tiananmen" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>Tiananmen</h3>
+            <p>Tiananmen is a well-known landmark in Beijing. This picture shows the red walls and the lights on the gate at night.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/beijing/02-guomao.jpg" alt="Guomao" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>Guomao</h3>
+            <p>Guomao is part of modern Beijing. Tall buildings behind traditional rooftops show the old and new sides of the city.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/beijing/03-cbd.jpg" alt="Beijing CBD" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>Beijing CBD</h3>
+            <p>The Central Business District, or CBD, has many tall office buildings. Its busy roads and evening lights show a lively city scene.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/beijing/04-forbidden-city.jpg" alt="The Forbidden City" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>The Forbidden City</h3>
+            <p>The Forbidden City shows the historic side of Beijing. Its palace buildings and tiled roofs look warm in the evening light.</p>
+          </div>
+        </article>
+      </div>
+      <p><a href="#top">Back to top &uarr;</a></p>
+    </section>
+    <!-- ===== Shanghai section ===== -->
+    <section id="shanghai">
+      <h2>&#x1F303; Shanghai</h2>
+      <p>Shanghai is an important economic and financial center in China. Its modern skyline, the Bund, and Shanghai Disneyland show different sides of the city.</p>
+      <div class="cards">
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/shanghai/01-lujiazui-night.jpg" alt="Lujiazui at Night" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>Lujiazui at Night</h3>
+            <p>Lujiazui has many modern skyscrapers. The city lights and the Huangpu River show the busy, modern side of Shanghai.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/shanghai/02-oriental-pearl-river.jpg" alt="The Oriental Pearl Tower and the Huangpu River" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>The Oriental Pearl Tower and the Huangpu River</h3>
+            <p>The Oriental Pearl Tower stands beside the Huangpu River. Across the river, the Bund has historic buildings along the waterfront.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/shanghai/03-lujiazui-sunset.jpg" alt="The Lujiazui Skyline at Sunset" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>The Lujiazui Skyline at Sunset</h3>
+            <p>The Bund is a place to enjoy views of the Huangpu River and the Lujiazui skyline. At sunset, the buildings stand against a pink sky.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/shanghai/04-disney-castle.jpg" alt="Shanghai Disneyland" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>Shanghai Disneyland</h3>
+            <p>Shanghai Disneyland is a theme park for a day out with family or friends. This picture shows its castle and a reflection in the water.</p>
+          </div>
+        </article>
+      </div>
+      <p><a href="#top">Back to top &uarr;</a></p>
+    </section>
+    <!-- ===== Chengdu section ===== -->
+    <section id="chengdu">
+      <h2>&#x1F43C; Chengdu</h2>
+      <p>Chengdu offers city views, panda culture, riverside scenery in Dujiangyan, and Sichuan hotpot. It is a city with plenty to see and taste.</p>
+      <div class="cards">
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/chengdu/01-city-view.jpg" alt="Chengdu City View" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>Chengdu City View</h3>
+            <p>Chengdu has modern buildings and green spaces along the river. This city view shows its skyline and riverside lights.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/chengdu/02-panda-culture.jpg" alt="Panda Culture" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>Panda Culture</h3>
+            <p>Pandas are a symbol of Chengdu. This playful panda sculpture shows how panda-themed decorations are part of the city.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/chengdu/03-dujiangyan-night.jpg" alt="Dujiangyan at Night" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>Dujiangyan at Night</h3>
+            <p>Dujiangyan has riverside scenery and traditional architecture. At night, warm lights on the buildings contrast with the blue light on the water.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/chengdu/04-sichuan-hotpot.jpg" alt="Sichuan Hotpot" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>Sichuan Hotpot</h3>
+            <p>Sichuan hotpot is a spicy meal to share with friends. Meat and vegetables are cooked in a hot broth and served with dipping sauces.</p>
+          </div>
+        </article>
+      </div>
+      <p><a href="#top">Back to top &uarr;</a></p>
+    </section>
+    <!-- ===== Xian section ===== -->
+    <section id="xian">
+      <h2>&#x1F5FF; Xi&#x27;an</h2>
+      <p>Xi'an brings history and modern city life together. Explore its city wall, Tang-style night scenes, Terracotta Warriors, and traditional architecture.</p>
+      <div class="cards">
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/xian/01-city-wall-and-skyline.jpg" alt="Xi&#x27;an: Old and New" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>Xi&#x27;an: Old and New</h3>
+            <p>Xi&#x27;an brings old and new together. This picture shows the city wall and traditional-style towers with modern buildings in the distance.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/xian/02-grand-tang-night.jpg" alt="Grand Tang Mall at Night" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>Grand Tang Mall at Night</h3>
+            <p>Grand Tang Mall is a pedestrian area with Tang-style buildings and colorful lights. Its lanterns and night scenes create a lively atmosphere.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/xian/03-terracotta-warriors.jpg" alt="The Terracotta Warriors" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>The Terracotta Warriors</h3>
+            <p>The Terracotta Warriors are an important part of Xi&#x27;an&#x27;s history. Rows of clay soldiers and horses make this archaeological site impressive.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="photo">
+            <img src="images/xian/04-traditional-architecture.jpg" alt="Traditional Architecture" loading="lazy">
+          </div>
+          <div class="card-text">
+            <h3>Traditional Architecture</h3>
+            <p>Layered roofs, painted details, and red columns show traditional Chinese architectural style. This picture highlights the details of the buildings.</p>
+          </div>
+        </article>
+      </div>
+      <p><a href="#top">Back to top &uarr;</a></p>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer>
+    <p>Travel Guide | Final Exam Project</p>
+    <p>Beijing · Shanghai · Chengdu · Xi'an</p>
+  </footer>
+
+
+  <!-- Our JavaScript file. It is loaded at the end so the page is ready first -->
+  <script src="js/script.js"></script>
+</body>
+</html>

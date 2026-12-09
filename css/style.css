@@ -1,0 +1,286 @@
+/* =========================================================
+   Travel Guide - Main Stylesheet
+   Final Exam Project
+
+   Colors we use:
+   #3b9eff = sky blue (main color)
+   #e6f3ff = very light blue
+   #ff7a8a = pink
+   #e8faf3 = light green
+   #fff6dc = light yellow
+   #2f3a4a = text color
+   ========================================================= */
+
+
+/* ---------- 1. Whole page ---------- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fbfdff;   /* almost white */
+  color: #2f3a4a;
+  line-height: 1.6;            /* space between lines */
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 28px;
+  color: #3b9eff;
+}
+
+a {
+  color: #3b9eff;
+}
+
+/* Pictures are never wider than their box */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+/* ---------- 2. Header and menu ---------- */
+header {
+  background-color: white;
+  position: sticky;            /* header stays at the top when you scroll */
+  top: 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);   /* small shadow under it */
+}
+
+/* Flexbox puts the site name and the menu in one row */
+.header-content {
+  max-width: 1100px;
+  margin: 0 auto;              /* center on the page */
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;   /* name on the left, menu on the right */
+  flex-wrap: wrap;
+}
+
+.site-name {
+  color: #3b9eff;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;       /* no underline */
+}
+
+nav a {
+  color: #2f3a4a;
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 20px;         /* round corners */
+}
+
+/* Light blue bubble on hover and on the page you are on */
+nav a:hover,
+nav a.active {
+  background-color: #e6f3ff;
+  color: #3b9eff;
+}
+
+/* Menu button is hidden on big screens */
+#menu-button {
+  display: none;
+}
+
+
+/* ---------- 3. Main area ---------- */
+main {
+  max-width: 1100px;
+  margin: 0 auto;              /* center on the page */
+  padding: 20px;
+}
+
+section {
+  margin: 40px 0;              /* space between sections */
+}
+
+
+/* ---------- 4. Hero, top of the home page ---------- */
+/* Grid makes two columns: text on the left, photo on the right */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+  background-color: #e6f3ff;
+  padding: 40px;
+  border-radius: 24px;
+}
+
+.hero img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;           /* fill the box without stretching */
+  border-radius: 20px;
+  border: 8px solid white;
+}
+
+
+/* ---------- 5. Buttons ---------- */
+.button,
+button {
+  display: inline-block;
+  background-color: #3b9eff;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;             /* hand cursor on hover */
+}
+
+/* Button gets darker when the mouse is on it */
+.button:hover,
+button:hover {
+  background-color: #1f7fe0;
+}
+
+/* Pink button */
+.pink {
+  background-color: #ff7a8a;
+}
+
+
+/* ---------- 6. Cards on destinations and gallery ---------- */
+/* Grid puts the cards in rows (4 in a row on a big screen) */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.city-card,
+.place-card,
+.gallery-card {
+  background-color: white;
+  border-radius: 16px;
+  overflow: hidden;            /* keep the photo inside the round corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin: 0;
+}
+
+/* Card moves up a little when the mouse is on it */
+.city-card:hover,
+.place-card:hover,
+.gallery-card:hover {
+  transform: translateY(-6px);
+}
+
+.city-card img,
+.place-card img,
+.gallery-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-text {
+  padding: 15px;
+}
+
+.card-text h3 {
+  margin-top: 0;
+}
+
+figcaption {
+  padding: 10px 15px;
+  font-weight: bold;
+}
+
+
+/* ---------- 7. Small parts ---------- */
+/* Round links that jump to each city */
+.city-links a {
+  display: inline-block;
+  background-color: #e6f3ff;
+  padding: 6px 16px;
+  margin: 4px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+/* Colored box */
+.box {
+  background-color: #e8faf3;   /* light green */
+  padding: 25px;
+  border-radius: 20px;
+}
+
+.yellow {
+  background-color: #fff6dc;   /* light yellow */
+}
+
+/* Text that JavaScript writes (random city, fun fact) */
+.result {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff7a8a;
+}
+
+
+/* ---------- 8. Contact form ---------- */
+form label {
+  display: block;
+  font-weight: bold;
+  margin-top: 14px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  border: 2px solid #e6f3ff;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+form button {
+  margin-top: 18px;
+}
+
+
+/* ---------- 9. Footer ---------- */
+footer {
+  background-color: #e6f3ff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+
+/* ---------- 10. Phones, screen smaller than 700px ---------- */
+@media (max-width: 700px) {
+  /* Show the menu button */
+  #menu-button {
+    display: block;
+  }
+
+  /* Hide the menu links */
+  nav {
+    display: none;
+    width: 100%;
+  }
+
+  /* Show the links when JavaScript adds the class "open" */
+  nav.open {
+    display: block;
+  }
+
+  /* Each link on its own line */
+  nav a {
+    display: block;
+  }
+
+  /* Hero becomes one column */
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+}
